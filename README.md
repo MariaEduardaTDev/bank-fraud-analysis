@@ -55,4 +55,4 @@ The focus was to understand the **logic behind financial anomaly detection** and
 
 ---
 
-👩‍💻 Developed by **Maria Eduarda Tavares** — part of my continuous learning journey in data, cloud, and AI.
+👩‍💻 Developed by **Maria Eduarda Tavares** — part of my continuous learning journey in data.
